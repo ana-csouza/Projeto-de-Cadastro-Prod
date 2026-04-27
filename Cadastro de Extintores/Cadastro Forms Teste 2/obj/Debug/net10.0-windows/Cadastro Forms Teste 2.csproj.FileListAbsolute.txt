@@ -1,0 +1,17 @@
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\bin\Debug\net10.0-windows\Cadastro Forms Teste 2.exe
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\bin\Debug\net10.0-windows\Cadastro Forms Teste 2.deps.json
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\bin\Debug\net10.0-windows\Cadastro Forms Teste 2.runtimeconfig.json
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\bin\Debug\net10.0-windows\Cadastro Forms Teste 2.dll
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\bin\Debug\net10.0-windows\Cadastro Forms Teste 2.pdb
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\Cadastro_Forms_Teste_2.Properties.Resources.resources
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\Cadastro Forms Teste 2.csproj.GenerateResource.cache
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\Cadastro Forms Teste 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\Cadastro Forms Teste 2.AssemblyInfoInputs.cache
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\Cadastro Forms Teste 2.AssemblyInfo.cs
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\Cadastro Forms Teste 2.csproj.CoreCompileInputs.cache
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\Cadastro Forms Teste 2.dll
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\refint\Cadastro Forms Teste 2.dll
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\Cadastro Forms Teste 2.pdb
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\Cadastro Forms Teste 2.genruntimeconfig.cache
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\ref\Cadastro Forms Teste 2.dll
+C:\Users\anaso\OneDrive\Documentos\Faculdade\Projeto Cadastro\Cadastro Forms Teste 2\Cadastro Forms Teste 2\obj\Debug\net10.0-windows\Cadastro_de_Extintores.Form1.resources
